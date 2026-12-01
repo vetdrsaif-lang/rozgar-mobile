@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rozgar Mobile — Jobs aur Mobile Prices | Pakistan + Gulf + UK, USA</title>
+<meta name="description" content="Rozgar Mobile: Pakistan, Saudi, UAE, Qatar, UK, USA aur Australia ki latest jobs aur mobile prices. PKR, USD, AED, SAR, GBP mein prices. Free, roz update.">
+<!-- Google Search Console verification: paste your meta tag here, e.g. <meta name="google-site-verification" content="PASTE_YOUR_CODE_HERE"> -->
+<!-- Google Analytics 4: replace G-XXXXXXXXXX with your real Measurement ID from analytics.google.com -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
+<link rel="preconnect" href="https://ipapi.co">
+<link rel="dns-prefetch" href="https://ipapi.co">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="icon" type="image/png" sizes="192x192" href="favicon.png">
+<link rel="apple-touch-icon" href="favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Rozgar Mobile">
+<meta property="og:title" content="Rozgar Mobile — Jobs aur Mobile Prices | Pakistan + Gulf + UK, USA">
+<meta property="og:description" content="Rozgar Mobile: Pakistan, Saudi, UAE, Qatar, UK, USA aur Australia ki latest jobs aur mobile prices. PKR, USD, AED, SAR, GBP mein prices. Free, roz update.">
+<meta property="og:url" content="https://vetdrsaif-lang.github.io/rozgar-mobile-pk/">
+<meta property="og:image" content="https://vetdrsaif-lang.github.io/rozgar-mobile-pk/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Rozgar Mobile — Jobs aur Mobile Prices | Pakistan + Gulf + UK, USA">
+<meta name="twitter:description" content="Rozgar Mobile: Pakistan, Saudi, UAE, Qatar, UK, USA aur Australia ki latest jobs aur mobile prices. PKR, USD, AED, SAR, GBP mein prices. Free, roz update.">
+<meta name="twitter:image" content="https://vetdrsaif-lang.github.io/rozgar-mobile-pk/og-image.jpg">
+<link rel="canonical" href="https://vetdrsaif-lang.github.io/rozgar-mobile-pk/">
+<style>body{font-family:system-ui,Arial,sans-serif;margin:0;color:#111;background:#f7f7f7}header{background:#0b5e3a;color:#fff;padding:18px 16px}header h1{margin:0;font-size:26px}header p{margin:6px 0 0;opacity:.9}nav{background:#083f27;padding:10px 16px;display:flex;gap:14px;flex-wrap:wrap}nav a{color:#fff;text-decoration:none;font-weight:600}.bar{background:#fff;padding:12px 16px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;border-bottom:1px solid #ddd}select,button,input{padding:9px 10px;font-size:15px;border:1px solid #999;border-radius:6px}button{background:#0b5e3a;color:#fff;border:none;cursor:pointer}main{max-width:1000px;margin:0 auto;padding:16px}.card{background:#fff;border:1px solid #ddd;border-radius:10px;padding:14px;margin:12px 0}.card h3{margin:0 0 6px}.price{font-size:20px;font-weight:800;color:#0b5e3a}.muted{color:#555;font-size:14px}.tag{display:inline-block;background:#e8f5ee;border-radius:20px;padding:3px 10px;font-size:13px;margin:2px}.warn{background:#fff3cd;border:1px solid #e6c200;padding:12px;border-radius:8px}footer{background:#111;color:#ddd;padding:16px;text-align:center;font-size:14px}a{color:#0b5e3a}#cookieBanner{position:fixed;left:0;right:0;bottom:0;background:#111;color:#fff;padding:12px 16px;display:none;z-index:999;box-shadow:0 -2px 10px rgba(0,0,0,.3)}#cookieBanner p{margin:0 0 8px;font-size:14px}#cookieBanner a{color:#9fdcb9}#cookieBanner button{background:#0b5e3a;color:#fff;border:none;padding:9px 14px;border-radius:6px;cursor:pointer;margin-right:8px;font-size:14px}</style>
+<script src="data.js"></script></head><body>
+<header><h1>Rozgar Mobile</h1><p id="tagline">Jobs aur Mobile Prices — Pakistan + Gulf + UK, USA, Australia | Free, roz update</p></header>
+<nav><a href="index.html">Home</a><a href="jobs.html">Jobs</a><a href="mobiles.html">Mobile Prices</a><a href="article-gulf-jobs.html">Gulf Jobs Guide</a><a href="article-uk-visa.html">UK Visa Guide</a><a href="article-best-mobiles-under-50000.html">Best Mobiles Under 50,000</a><a href="article-best-mobiles-under-100000.html">Best Mobiles Under 100,000</a></nav>
+<div class="bar">
+<label>🌍 Country: <select id="country"></select></label>
+<label>🌐 Language: <select id="lang"><option value="ur">Urdu + English</option><option value="en">English</option></select></label>
+<button onclick="detectCountry()">📍 Auto-detect</button>
+<span id="detected" class="muted"></span>
+<input id="q" placeholder="Search jobs / mobiles…" oninput="render()" style="flex:1;min-width:180px">
+</div>
+<main>
+<div class="warn"><b>⚠️ Zaroori:</b> <span id="warnText">Jobs aur prices roz badalte hain. Apply ya khareedne se pehle official source se confirm karo. Koi bhi asli employer / sarkari idara job ke liye paisa nahi mangta — paisa mangne wala fraud hai, kabhi mat do.</span><br><span class="muted">Last updated: <b id="upd"></b> • Rates (approx, 24 Nov 2026): 1 USD = Rs 276, 1 AED = Rs 75.28, 1 SAR = Rs 73.7, 1 QAR = Rs 75.8, 1 GBP ≈ Rs 365. Converted prices approx hain.</span></div>
+<section><h2 id="jobsH">💼 Latest Jobs — <span id="jobsCount"></span></h2><p class="muted" id="jobsSub">Pakistan jobs pehle, phir Gulf, UK, USA, Australia. Country badlo to us mulk ki jobs pehle dikhengi.</p><div id="jobs"></div><p><a href="jobs.html">All jobs →</a> | <a href="article-gulf-jobs.html">Gulf mein diploma jobs kaise lein? →</a> | <a href="article-uk-visa.html">UK visa 2026 rules →</a></p></section>
+<section><h2 id="mobH">📱 Mobile Prices — <span id="mobCount"></span></h2><p class="muted">Pakistan PKR price listed hai. Country badalne par price us currency mein convert ho jayega (approx).</p><div id="mobs"></div><p><a href="mobiles.html">All mobiles →</a> | <a href="article-trending-mobiles-nov-2026.html">🔥 Trending Mobiles Nov 2026 →</a> | <a href="article-best-mobiles-under-50000.html">50,000 se neeche best mobiles →</a> | <a href="article-best-mobiles-under-100000.html">100,000 se neeche best mobiles →</a></p></section>
+<section class="card"><h2>Kaise use karein?</h2><p>Pakistan se dekh rahe ho to Urdu + English aur PKR prices dikhengi. UAE se dekho ge to AED aur UAE jobs, Saudi se SAR aur Saudi jobs, UK se GBP aur UK jobs — country selector se khud bhi badal sakte ho, ya Auto-detect dabao. Language button se Urdu / English badlo.</p><p>Contact: Dr Saif — vetdrsaif@gmail.com</p></section>
+</main>
+<footer>Rozgar Mobile • Free website • Jobs/prices 24 Nov 2026 tak check ki gayi hain, roz badalti hain • <a href="privacy.html" style="color:#9fdcb9">Privacy Policy</a> • <a href="terms.html" style="color:#9fdcb9">Terms &amp; Conditions</a> • <a href="sitemap.xml" style="color:#9fdcb9">Sitemap</a></footer>
+<script>
+let country = localStorage.getItem('rm_country') || 'PK';
+let lang = localStorage.getItem('rm_lang') || 'ur';
+const sel=document.getElementById('country');
+Object.entries(COUNTRIES).forEach(([k,v])=>{let o=document.createElement('option');o.value=k;o.textContent=v.flag+' '+v.name;sel.appendChild(o);});
+sel.value=country; document.getElementById('lang').value=lang;
+sel.onchange=()=>{country=sel.value;localStorage.setItem('rm_country',country);render();};
+document.getElementById('lang').onchange=e=>{lang=e.target.value;localStorage.setItem('rm_lang',lang);render();};
+document.getElementById('upd').textContent=UPDATED_ON;
+function detectCountry(){
+  document.getElementById('detected').textContent='Detect kar raha hoon…';
+  // 1) timezone + language se andaza, 2) free ipapi.co se country
+  const tz=Intl.DateTimeFormat().resolvedOptions().timeZone||'';
+  let guess='PK'; if(/Dubai|Asia\/Dubai/.test(tz))guess='AE'; else if(/Riyadh|Asia\/Riyadh/.test(tz))guess='SA'; else if(/Doha|Asia\/Qatar/.test(tz))guess='QA'; else if(/London|Europe\/London/.test(tz))guess='GB'; else if(/New_York|Chicago|Los_Angeles|America\//.test(tz))guess='US';
+  fetch('https://ipapi.co/json/').then(r=>r.json()).then(d=>{ if(d&&d.country_code){country=d.country_code; if(!COUNTRIES[country]) country='PK'; } else country=guess; sel.value=country; localStorage.setItem('rm_country',country); document.getElementById('detected').textContent='Detected: '+COUNTRIES[country].name+' (ipapi.co)'; render(); }).catch(()=>{ country=guess; sel.value=country; localStorage.setItem('rm_country',country); document.getElementById('detected').textContent='Detected (timezone): '+COUNTRIES[country].name+' — IP API fail, Pakistan default nahi, timezone se set kiya'; render(); });
+}
+// auto-detect on first visit only
+if(!localStorage.getItem('rm_country')){ detectCountry(); }
+function render(){
+  const q=(document.getElementById('q').value||'').toLowerCase();
+  const curr=COUNTRIES[country].curr;
+  const sorted=[...JOBS].sort((a,b)=> (a.country===country?0:1)-(b.country===country?0:1));
+  const jobs=sorted.filter(j=>!q||(j.title+j.org+j.place).toLowerCase().includes(q));
+  document.getElementById('jobsCount').textContent=jobs.length+' jobs';
+  document.getElementById('jobs').innerHTML=jobs.map(j=>`<div class="card"><h3>${j.title}</h3><div><span class="tag">${j.org}</span><span class="tag">${j.place}</span><span class="tag">${j.edu}</span></div><p><b>Last date:</b> ${j.last}</p><p class="muted">${j.note}</p><p><a href="${j.link}" target="_blank" rel="noopener">Official source →</a></p></div>`).join('')||'<p>No jobs found.</p>';
+  const mobs=MOBILES.filter(m=>!q||m.name.toLowerCase().includes(q));
+  document.getElementById('mobCount').textContent=mobs.length+' mobiles';
+  document.getElementById('mobs').innerHTML=mobs.map(m=>`<div class="card"><div style="display:flex;gap:14px;flex-wrap:wrap;align-items:flex-start">${m.img?`<img src="${m.img}" alt="${m.name}" loading="lazy" style="width:150px;height:150px;object-fit:contain;background:#fff;border:1px solid #eee;border-radius:8px">`:''}<div style="flex:1;min-width:220px"><h3>${m.name} <span class="muted">(${m.ram})</span></h3><div class="price">${convertPrice(m,curr)}</div><div class="muted">Pakistan: Rs ${m.pkr.toLocaleString('en-PK')} • USD $${Math.round(m.pkr/276)} approx</div>${m.spec?`<p><b>Specs:</b> ${m.spec}</p>`:''}<p class="muted">${m.note}</p></div></div></div>`).join('');
+}
+render();
+</script><div id="cookieBanner" role="dialog" aria-label="Cookie consent"><p>Ye site aapki pasand (country/language) save karne ke liye aapke browser ki local storage use karti hai, aur country detect karne ke liye ipapi.co se rabta karti hai. Mazeed tafseel ke liye <a href="privacy.html">Privacy Policy</a> dekhein.</p><button onclick="rmCookie('yes')">Accept</button><button onclick="rmCookie('no')">Decline</button></div><script>function rmCookie(v){localStorage.setItem('rm_cookie',v);document.getElementById('cookieBanner').style.display='none';}if(!localStorage.getItem('rm_cookie')){document.getElementById('cookieBanner').style.display='block';}</script>
+</body></html>
