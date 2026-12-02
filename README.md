@@ -20,7 +20,7 @@ Site: Rozgar Mobile — Jobs + Mobile Prices, Pakistan + Gulf + UK/USA/Australia
 - 404 page: `404.html` (Netlify khud serve karta hai).
 - Force HTTPS + security headers: `netlify.toml` mein.
 - Analytics: GA4 gtag snippet har page par hai, lekin Measurement ID abhi placeholder hai (`G-XXXXXXXXXX`). **Asli ID analytics.google.com se GA4 property bana kar replace karna hai** — har page mein wohi string dhoond kar badlo.
-- Search Console verification: har page ke `<head>` mein comment hai — wahan apna `<meta name="google-site-verification" ...>` tag paste karo, phir Search Console mein sitemap submit karo: `https://vetdrsaif-lang.github.io/rozgar-mobile-pk/sitemap.xml`.
+- Search Console verification: har page ke `<head>` mein comment hai — wahan apna `<meta name="google-site-verification" ...>` tag paste karo, phir Search Console mein sitemap submit karo: `https://vetdrsaif-lang.github.io/rozgar-mobile/sitemap.xml`.
 - Images compress ki gayi hain (max 400px, ~60% chhoti). data.js mein koi job/price tabdeeli nahi.
 - **Deploy: Netlify credits 3 Dec 2026 tak khatam hain.** 3 Dec ko poora `jobs-mobile-site/` folder Netlify Drop par dobara upload karo (same rozgar-mobile-pk project — naya site mat banao).
 ## Kya NAHI karna
