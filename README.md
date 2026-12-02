@@ -25,5 +25,5 @@ Site: Rozgar Mobile — Jobs + Mobile Prices, Pakistan + Gulf + UK/USA/Australia
 - **Deploy: Netlify credits 3 Dec 2026 tak khatam hain.** 3 Dec ko poora `jobs-mobile-site/` folder Netlify Drop par dobara upload karo (same rozgar-mobile-pk project — naya site mat banao).
 ## Kya NAHI karna
 - AdSense apply mat karo jab tak traffic na ho (pehle 20-30 articles + traffic chahiye).
-- Google Search Console: Dr Saif ke Google account se karna hai, bina uske mat karo.
+- Google Search Console: Google account se karna hai, bina uske mat karo.
 - Koi fake job/price mat likho, kisi se job ke liye paisa mat lo/mango.
